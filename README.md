@@ -1,11 +1,11 @@
-### Hi, I'm Florent 👋
+I make batteries smarter. Lead Engineer at [Azimut Energy](https://github.com/azimut-energy)
 
-Software engineer based in Wallonia, Belgium.
+I build back-offices and automation for small businesses at [Escape Key](https://escapekey.be)
 
-- 🔋 **Lead Engineer at [Azimut Energy](https://github.com/azimut-energy)**: making batteries smarter
-- 🗝️ **Founder of [Escape Key](https://escapekey.be)**: custom software, back-offices and automation for businesses
-- 🏓 **Maker of [BePing](https://github.com/BePing)**: the app Belgian table tennis players use to follow their results
+I made Belgian table tennis players trackable with [BePing](https://github.com/BePing)
 
-**Stack:** Go · Rust · Swift · Kotlin · TypeScript / Nuxt · IoT
+Go · Rust · Swift · Kotlin · Nuxt · IoT · and whatever comes next
 
-📫 [florent@escapekey.be](mailto:florent@escapekey.be) · [escapekey.be](https://escapekey.be)
+Based in Wallonia, Belgium
+
+florent@escapekey.be
