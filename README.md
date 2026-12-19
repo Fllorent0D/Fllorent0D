@@ -1,9 +1,11 @@
-I make batteries smarter - Lead Engineer @ Azimut Energy
+### Hi, I'm Florent 👋
 
-I made Belgian table tennis players trackable - BePing
+Software engineer based in Wallonia, Belgium.
 
-Go · Nuxt · IoT · Flutter · and whatever comes next
+- 🔋 **Lead Engineer at [Azimut Energy](https://github.com/azimut-energy)**: making batteries smarter
+- 🗝️ **Founder of [Escape Key](https://escapekey.be)**: custom software, back-offices and automation for businesses
+- 🏓 **Maker of [BePing](https://github.com/BePing)**: the app Belgian table tennis players use to follow their results
 
-Based in Wallonia, Belgium
+**Stack:** Go · Rust · Swift · Kotlin · TypeScript / Nuxt · IoT
 
-f.cardoen@me.com
+📫 [florent@escapekey.be](mailto:florent@escapekey.be) · [escapekey.be](https://escapekey.be)
